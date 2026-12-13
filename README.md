@@ -127,3 +127,10 @@ Older exports are kept under `https://rism.digital/exports/archive/`, listed in
 [Local rendering instructions](pilot/render-pair.md) describe the offline
 Verovio comparison tool and its generated example. Five real-record visual
 checks remain pending; the example contains no RISM candidate matches.
+
+## Expanded matching (draft)
+
+[Interval and near-match instructions](pilot/near-match.md) describe the new
+matcher and shuffled controls. The [generated-control results](results/2026-10-28-near-matching.md)
+are synthetic checks only. The pinned-export exact-count comparison and real
+counts by genre remain pending.
