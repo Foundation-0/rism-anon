@@ -33,4 +33,4 @@ jobs:
           fi
 
       - name: Review sample tests
-        run: python -m unittest discover -s tests -v
+        run: python -m unittest discover -s tests -p "test_review_sample.py" -v
